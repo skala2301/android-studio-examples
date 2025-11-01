@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Compose_Article_Tutorial_1_Quiz_3</string>
+    <string name="composable_text">Text composable</string>
+    <string name="composable_text_description">Displays text and follows the recommended Material Design guidelines.</string>
+    <string name="composable_image">Image composable</string>
+    <string name="composable_image_description">Creates a composable that lays out and draws a given Painter class object.</string>
+    <string name="composable_row">Row composable</string>
+    <string name="composable_row_description">Creates a composable that lays out and draws a given Painter class object.</string>
+    <string name="composable_column">Row composable</string>
+    <string name="composable_column_description">Creates a composable that lays out and draws a given Painter class object.</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Compose_Article_Tutorial_1_Quiz_2</string>
+    <string name="message_success">All tasks completed</string>
+    <string name="message_ok">Nice work!</string>
+</resources>

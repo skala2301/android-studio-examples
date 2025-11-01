@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BirthDateCardApp_Tutorial_1</string>
+    <string name="happy_birthday_text">Happy Birthday Karol G</string>
+    <string name="signature_text">From Daniel</string>
+</resources>
